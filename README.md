@@ -1,0 +1,2 @@
+# Ngetich-AI
+AI assistant 
